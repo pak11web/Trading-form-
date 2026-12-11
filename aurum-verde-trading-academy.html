@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aurum Verde Trading Academy – by Saim Ali</title>
+<meta name="claude:search" content="Website of Aurum Verde Trading Academy by Saim Ali, a premium trading school teaching forex, stocks and crypto. Shows candlestick chart illustrations, three programs, and a glass registration form that sends the student's details to the academy on WhatsApp. Dark forest green with a lime glow.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0F1F17;--forest:#1E3A2E;--moss:#3E5A3F;--sage:#6B7F67;--cream:#C7CBB8;--slate:#3D4337;--glow:#D4E84F;--glass:rgba(199,203,184,.07);--edge:rgba(199,203,184,.22);
+--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#0F1F17}}
+:root[data-theme="dark"]{--ink:#0F1F17}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(520px 320px at -5% 20%,rgba(212,232,79,.36),transparent 70%),radial-gradient(520px 320px at 105% 78%,rgba(212,232,79,.28),transparent 70%),radial-gradient(900px 600px at 50% 0%,rgba(107,127,103,.35),transparent 70%),linear-gradient(180deg,var(--ink),var(--forest) 55%,var(--ink))}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--cream)}
+.brand svg{width:50px;height:50px}
+.brand b{font-family:var(--serif);font-size:1.5rem;letter-spacing:.14em;font-weight:600;display:block;line-height:1.1}
+.brand span{font-size:.7rem;letter-spacing:.3em;color:var(--sage)}
+nav a{color:var(--cream);text-decoration:none;font-size:.92rem;margin-left:26px;opacity:.8}
+nav a:hover,nav a:focus-visible{opacity:1;color:var(--glow)}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:26px;-webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center;padding:44px 0 70px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.02;margin:0 0 22px}
+.lead{font-size:1.08rem;color:#aeb5a0;max-width:46ch;margin:0 0 30px}
+.btn{display:inline-block;padding:15px 30px;border-radius:14px;font:600 1rem var(--sans);color:var(--ink);text-decoration:none;border:0;cursor:pointer;background:linear-gradient(135deg,var(--cream),#a9c06a);box-shadow:0 10px 30px rgba(212,232,79,.25);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 36px rgba(212,232,79,.4)}
+.chart{padding:18px}
+.chart svg{display:block;width:100%;height:auto}
+.chart .cap{display:flex;justify-content:space-between;font-size:.8rem;color:var(--sage);padding:10px 6px 0}
+.cap em{font-style:normal;color:var(--glow)}
+section{padding:40px 0 60px}
+h2.t{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.7rem);font-weight:600;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.prog{padding:20px 22px 26px}
+.prog svg{display:block;width:100%;height:auto;border-radius:16px;background:rgba(15,31,23,.55);margin-bottom:18px}
+.prog h3{font-family:var(--serif);font-size:1.55rem;margin:0 0 8px;font-weight:600}
+.prog p{margin:0 0 14px;color:#aeb5a0;font-size:.94rem}
+.prog small{color:var(--glow)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.about .glass{padding:34px;text-align:center}
+.about .glass svg{width:150px;height:150px}
+.about p{color:#aeb5a0;max-width:58ch}
+.reg{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.card{padding:34px 32px}
+.card h2{font-family:var(--serif);font-size:1.9rem;margin:0 0 4px;font-weight:600}
+.sub{margin:0 0 22px;color:var(--sage);font-size:.92rem}
+label{display:block;font-size:.82rem;color:#aeb5a0;margin:0 0 6px}
+.f{margin-bottom:16px}
+input,select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--edge);background:rgba(15,31,23,.55);color:var(--cream);font:inherit;font-size:.95rem}
+select option{background:var(--forest);color:var(--cream)}
+input::placeholder{color:#7d8873}
+input:focus-visible,select:focus-visible,.btn:focus-visible{outline:2px solid var(--glow);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.err{color:#e9b38f;font-size:.78rem;min-height:1em;margin-top:4px;display:block}
+button.btn{width:100%}
+.fine{font-size:.76rem;color:var(--sage);text-align:center;margin:14px 0 0}
+.done{text-align:center;padding:26px 6px}
+.tick{width:64px;height:64px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--glow);box-shadow:0 0 30px rgba(212,232,79,.35);color:var(--glow);font-size:1.8rem}
+[hidden]{display:none!important}
+footer{border-top:1px solid var(--edge);padding:26px 0 36px;color:var(--sage);font-size:.84rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--cream)}
+@media (max-width:860px){.hero,.about,.reg{grid-template-columns:1fr;gap:34px}.grid{grid-template-columns:1fr}nav{display:none}}
+@media (max-width:420px){.row{grid-template-columns:1fr}.card{padding:26px 20px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="#top" aria-label="Aurum Verde Trading Academy">
+<svg viewBox="60 60 240 240" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C7CBB8"/><stop offset="1" stop-color="#6B7F67"/></linearGradient></defs><circle cx="180" cy="180" r="112" fill="#0F1F17" stroke="url(#g)" stroke-width="5"/><path d="M180 92 L124 252 M180 92 L236 252" stroke="url(#g)" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M112 222 L152 196 L174 212 L214 158 L256 120" stroke="#D4E84F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="256" cy="120" r="10" fill="#D4E84F"/></svg>
+<div><b>AURUM VERDE</b><span>TRADING ACADEMY</span><span style="display:block;font-size:.72rem;letter-spacing:.08em;margin-top:2px;color:var(--glow);font-style:italic">by Saim Ali</span></div></a>
+<nav><a href="#programs">Programs</a><a href="#about">About</a><a href="#register">Register</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+<div>
+<h1>Learn to trade with discipline, not guesswork.</h1>
+<p class="lead">Forex, stocks and crypto taught by Saim Ali through structured lessons, live market sessions and strict risk rules. Seats are limited each intake.</p>
+<a class="btn" href="#register">Register for the next intake</a>
+</div>
+<div class="glass chart">
+<svg id="c1" viewBox="0 0 600 380" role="img" aria-label="Candlestick chart trending upward"></svg>
+<div class="cap"><span>EUR/USD · Daily</span><em>Trend: up</em></div>
+</div>
+</div>
+
+<section id="programs">
+<h2 class="t">Three ways to study</h2>
+<div class="grid">
+<article class="glass prog"><svg id="c2" viewBox="0 0 300 160" role="img" aria-label="Line chart"></svg><h3>Foundation</h3><p>Charts, market structure, order types and a first risk plan. Built for people who have never placed a trade.</p><small>6 weeks</small></article>
+<article class="glass prog"><svg id="c3" viewBox="0 0 300 160" role="img" aria-label="Candlestick chart"></svg><h3>Professional</h3><p>Price action, strategy testing and journaling, with live sessions and weekly reviews of your trades.</p><small>12 weeks</small></article>
+<article class="glass prog"><svg id="c4" viewBox="0 0 300 160" role="img" aria-label="Rising bar chart"></svg><h3>Mentorship</h3><p>One-to-one guidance on your own plan, psychology and account growth over a full quarter.</p><small>Quarterly</small></article>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="glass"><svg viewBox="60 60 240 240" aria-hidden="true"><circle cx="180" cy="180" r="112" fill="#0F1F17" stroke="url(#g)" stroke-width="4"/><path d="M180 92 L124 252 M180 92 L236 252" stroke="url(#g)" stroke-width="10" stroke-linecap="round" fill="none"/><path d="M112 222 L152 196 L174 212 L214 158 L256 120" stroke="#D4E84F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="256" cy="120" r="9" fill="#D4E84F"/></svg></div>
+<div><h2 class="t">Taught by Saim Ali</h2>
+<p>Saim Ali runs every cohort personally. The academy teaches one idea first: protect your capital. Strategy, entries and exits come after you can size a position and accept a small loss.</p>
+<p>Students learn on live charts, keep a trade journal and get direct feedback on their trades.</p></div>
+</section>
+
+<section id="register" class="reg">
+<div><h2 class="t">Reserve your seat</h2><p class="lead">Fill in the form and your details open in WhatsApp, ready to send to Saim Ali. You will get a reply with intake dates and fees.</p></div>
+<div class="glass card">
+<form id="f" novalidate>
+<div class="f"><label for="n">Full name</label><input id="n" autocomplete="name" placeholder="Your full name"><span class="err" data-for="n"></span></div>
+<div class="row">
+<div class="f"><label for="e">Email</label><input id="e" type="email" autocomplete="email" placeholder="you@example.com"><span class="err" data-for="e"></span></div>
+<div class="f"><label for="p">WhatsApp number</label><input id="p" type="tel" autocomplete="tel" placeholder="+44 7000 000000"><span class="err" data-for="p"></span></div>
+</div>
+<div class="row">
+<div class="f"><label for="x">Experience</label><select id="x"><option value="">Select level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select><span class="err" data-for="x"></span></div>
+<div class="f"><label for="g2">Program</label><select id="g2"><option value="">Select program</option><option>Foundation</option><option>Professional</option><option>Mentorship</option></select><span class="err" data-for="g2"></span></div>
+</div>
+<button class="btn" type="submit">Register on WhatsApp</button>
+<p class="fine">Opens WhatsApp with your details. Tap Send to finish.</p>
+</form>
+<div class="done" id="ok" hidden>
+<div class="tick" aria-hidden="true">✓</div>
+<h2 id="okt">Almost done</h2>
+<p class="sub">WhatsApp should have opened with your details. If it did not, tap the button below, then press Send.</p>
+<a class="btn" id="wa" target="_blank" rel="noopener" href="#">Open WhatsApp</a>
+<p class="fine"><a href="#register" id="again" style="color:var(--cream)">Register another student</a></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer><span>© 2026 Aurum Verde Trading Academy by Saim Ali</span><span>Trading involves risk. Education only, not financial advice.</span></footer>
+</div>
+
+<script>
+(function(){
+var NS="http://www.w3.org/2000/svg";
+function el(p,t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+function rnd(s){return function(){s=(s*16807)%2147483647;return s/2147483647}}
+function pts(n,seed,H){var r=rnd(seed),v=H*.72,o=[];for(var i=0;i<n;i++){var op=v,cl=op+(r()-.36)*H*.09;var hi=Math.max(op,cl)+r()*H*.04,lo=Math.min(op,cl)-r()*H*.04;o.push([op,cl,hi,lo]);v=cl-H*.012}return o}
+function grid(s,W,H){for(var i=1;i<5;i++)el(s,"line",{x1:0,x2:W,y1:H*i/5,y2:H*i/5,stroke:"#C7CBB8","stroke-opacity":.08})}
+function candles(id,W,H,n,seed){var s=document.getElementById(id);grid(s,W,H);var d=pts(n,seed,H),w=W/n,x=w/2,line="";
+d.forEach(function(c,i){var up=c[1]<c[0],col=up?"#D4E84F":"#6B7F67",cx=x+i*w;
+el(s,"line",{x1:cx,x2:cx,y1:c[2],y2:c[3],stroke:col,"stroke-width":1.6});
+el(s,"rect",{x:cx-w*.3,y:Math.min(c[0],c[1]),width:w*.6,height:Math.max(2,Math.abs(c[0]-c[1])),rx:1.5,fill:col});
+line+=(i?" L":"M")+cx+" "+((c[0]+c[1])/2)});
+el(s,"path",{d:line,fill:"none",stroke:"#C7CBB8","stroke-opacity":.35,"stroke-width":1.4,"stroke-dasharray":"4 5"})}
+function lineChart(id,W,H,seed){var s=document.getElementById(id);grid(s,W,H);var r=rnd(seed),y=H*.8,d="M0 "+y,a="";
+for(var i=1;i<=24;i++){y-=r()*H*.06-H*.012;d+=" L"+(W*i/24)+" "+y}
+var g=el(s,"defs",{}),lg=el(g,"linearGradient",{id:"lg",x1:0,y1:0,x2:0,y2:1});
+el(lg,"stop",{offset:0,"stop-color":"#D4E84F","stop-opacity":.35});el(lg,"stop",{offset:1,"stop-color":"#D4E84F","stop-opacity":0});
+el(s,"path",{d:d+" L"+W+" "+H+" L0 "+H+"Z",fill:"url(#lg)"});
+el(s,"path",{d:d,fill:"none",stroke:"#D4E84F","stroke-width":2.5,"stroke-linejoin":"round"})}
+function bars(id,W,H){var s=document.getElementById(id);grid(s,W,H);var n=10,w=W/n;
+for(var i=0;i<n;i++){var h=H*(.18+i*.065);el(s,"rect",{x:i*w+w*.18,y:H-h,width:w*.64,height:h,rx:3,fill:i>6?"#D4E84F":"#6B7F67","fill-opacity":i>6?1:.8})}}
+candles("c1",600,380,34,7);lineChart("c2",300,160,11);candles("c3",300,160,18,23);bars("c4",300,160);
+var f=document.getElementById('f'),ok=document.getElementById('ok'),NUM="447458910914";
+function set(id,m){f.querySelector('[data-for="'+id+'"]').textContent=m||'';return !m}
+f.addEventListener('submit',function(ev){
+ev.preventDefault();
+var n=f.n.value.trim(),e=f.e.value.trim(),p=f.p.value.trim(),x=f.x.value,g=f.g2.value,v=true;
+v=set('n',n.length<3?'Enter your full name.':'')&&v;
+v=set('e',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)?'':'Enter a valid email address.')&&v;
+v=set('p',p.replace(/\D/g,'').length<10?'Enter a number with at least 10 digits.':'')&&v;
+v=set('x',x?'':'Choose your experience level.')&&v;
+v=set('g2',g?'':'Choose a program.')&&v;
+if(!v)return;
+var msg="New registration - Aurum Verde Trading Academy\n\nName: "+n+"\nEmail: "+e+"\nWhatsApp: "+p+"\nExperience: "+x+"\nProgram: "+g;
+var url="https://wa.me/"+NUM+"?text="+encodeURIComponent(msg);
+document.getElementById('wa').href=url;
+document.getElementById('okt').textContent='Thank you, '+n.split(' ')[0];
+f.hidden=true;ok.hidden=false;
+try{window.open(url,'_blank','noopener')}catch(err){}
+});
+document.getElementById('again').addEventListener('click',function(){f.reset();f.hidden=false;ok.hidden=true});
+})();
+</script>
+</body>
+</html>
